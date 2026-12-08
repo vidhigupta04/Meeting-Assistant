@@ -1,0 +1,15 @@
+
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+chroma_db/
+*.db
+*.sqlite3
+
+.DS_Store
